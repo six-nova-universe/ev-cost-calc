@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://six-nova-universe.github.io/ev-cost-calc/sitemap.xml
