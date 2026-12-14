@@ -157,7 +157,8 @@
       var sub = isIce
         ? (r.fuelEfficiency + 'km/L · ' + money(r.fuelPrice) + '원/L')
         : (m.detail + ' · 평균 ' + money(m.unitPrice) + '원/kWh');
-      var save = isIce ? '' : '<span class="bar-save">−' + savePct.toFixed(0) + '%</span>';
+      var save = isIce ? '' : '<span class="bar-save' + (savePct < 0 ? ' is-more' : '') + '">' +
+        (savePct >= 0 ? '−' + savePct.toFixed(0) : '+' + Math.abs(savePct).toFixed(0)) + '%</span>';
       return '' +
         '<div class="bar-row' + (isIce ? ' is-ice' : '') + '">' +
           '<span class="bar-label">' + m.label + save + '</span>' +
