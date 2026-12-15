@@ -30,7 +30,8 @@ robots.txt, sitemap.xml
 | `REPO_URL` | 저장소 주소 |
 | `PRODUCT_PRICE` | `'오픈 특가 6,900원'`처럼 넣으면 CTA 아래 가격 문구가 나옵니다. 비우면 숨김 |
 
-광고·제휴 배너 자리는 `index.html`의 `.ad-slot[data-slot]`입니다. 비어 있으면 화면에 나오지 않습니다(`.ad-slot:empty{display:none}`).
+광고·제휴 배너 자리는 `index.html`의 `.ad-slot[data-slot]` 3곳입니다(결과 하단 `result-bottom`, 충전 습관 아래 `habit-bottom`, FAQ 위 `faq-top`).
+비어 있거나 `hidden`이면 화면에 나오지 않으므로, `<ins class="adsbygoogle">`나 제휴 링크를 넣고 `hidden`을 지우면 바로 표시됩니다.
 
 ## 계산식
 
