@@ -71,4 +71,7 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
 ## 배포
 
 GitHub Pages(`main` 브랜치 루트)로 배포합니다. 파일을 고치고 `git push` 하면 1분 안에 반영됩니다.
+
+**CSS·JS를 고쳤을 때는 `index.html`의 `?v=` 숫자를 하나 올려 주세요**(현재 `?v=5`). GitHub Pages가 10분 캐시(`max-age=600`)를 보내서, 버전을 올리지 않으면 방문자의 브라우저가 예전 파일을 계속 씁니다.
+
 `assets/og-image.png`를 다시 만들려면 `python3 tools/make_og.py` (Pillow, `../ev-car-log/fonts`의 Pretendard 필요).
