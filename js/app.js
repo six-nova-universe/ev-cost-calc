@@ -410,6 +410,8 @@
       primary.href = CONFIG.KMONG_URL;
       primary.textContent = '크몽에서 엑셀 템플릿 보기';
       primary.setAttribute('rel', 'noopener');
+      primary.setAttribute('target', '_blank');
+      secondary.hidden = false;
       secondary.href = CONFIG.BLOG_URL;
       secondary.textContent = '계산법 자세히 보기 (블로그)';
       note.textContent = CONFIG.PRODUCT_PRICE
@@ -418,6 +420,7 @@
     } else {
       primary.href = CONFIG.KMONG_URL_PENDING;
       primary.setAttribute('rel', 'noopener');
+      secondary.hidden = true;
       note.textContent = '엑셀 템플릿은 크몽 심사 중입니다. 승인되면 이 버튼이 상품 페이지로 연결됩니다.';
     }
   }
