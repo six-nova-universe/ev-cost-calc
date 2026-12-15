@@ -364,6 +364,7 @@ fieldset { min-width: 0; margin: 0; border: 0; }
 .bar-value small { font-weight: 600; color: var(--muted); font-size: .74em; }
 .bar-track { grid-column: 1 / -1; height: 14px; background: #eef2f7; border-radius: 999px; overflow: hidden; }
 .bar-fill {
+  display: block;
   height: 100%; border-radius: 999px; width: 0;
   transition: width .55s cubic-bezier(.22, .9, .28, 1);
 }
